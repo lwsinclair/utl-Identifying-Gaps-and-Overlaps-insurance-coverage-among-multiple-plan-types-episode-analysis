@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-12T13:36:12Z",
+  "_captured_run_id": "r_019ebc0c9c6873f29919c443eaaf88c1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 16 rows from DATALINES.",
+    "NOTE: Wrote Have (16 rows, 4 columns).",
+    "NOTE: Read 16 rows from have.",
+    "NOTE: Wrote want (7 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 7 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

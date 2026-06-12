@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_retain_coverage",
+  "source_file": "utl-Identifying-Gaps-and-Overlaps-insurance-coverage-among-multiple-plan-types-episode-analysis.sas",
+  "source_blob_sha": "267731ede6f96e99a8781a6f66b7f6b9f46d45b2",
+  "source_commit": "27fd23b25d8a234026459ab7de85d4e52d8f9584",
+  "tier": "real_data",
+  "notes": "Retain-based episode analysis (Mike Rhoades/SUGI29 method): tracks LatestCoverageDate to handle overlapping plan periods; computes DaysCovered and DaysUncovered for 7 beneficiaries across 4 plan types. All data inline via DATALINES. The array-based alternative (Mark Keintz) was attempted but requires %sysevalf() of date literals as array bounds, which is not yet supported."
+}
